@@ -1,0 +1,3 @@
+-keep class com.itextpdf.** { *; }
+-dontwarn com.itextpdf.**
+-keep class com.inventario.religioso.data.entities.** { *; }
