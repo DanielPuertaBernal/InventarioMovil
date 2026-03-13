@@ -1,0 +1,7 @@
+# Gradle
+.gradle/
+build/
+
+# Kotlin
+*.class
+*.konan_bc
